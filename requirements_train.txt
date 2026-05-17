@@ -1,0 +1,20 @@
+# requirements_train.txt
+# Python 3.10+
+
+# Core ML
+torch==2.2.2
+transformers==4.40.1
+datasets==2.19.1
+tokenizers==0.19.1
+accelerate==0.29.3
+
+# Metrics
+scikit-learn==1.4.2
+numpy==1.26.4
+
+# Experiment tracking
+mlflow==2.12.2
+
+# Utilities
+tqdm==4.66.2
+huggingface-hub==0.22.2

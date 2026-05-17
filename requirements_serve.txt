@@ -1,0 +1,16 @@
+# requirements_serve.txt
+# Python 3.10+ — kept minimal for small Docker image
+
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+torch==2.2.2          # CPU-only wheel pulled via Dockerfile ARG
+transformers==4.40.1
+tokenizers==0.19.1
+huggingface-hub==0.22.2
+
+# Torch CPU-only note:
+# In the Dockerfile we install torch from the CPU-only index:
+#   pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cpu
+# Do NOT include the index-url here — Dockerfile handles it.
